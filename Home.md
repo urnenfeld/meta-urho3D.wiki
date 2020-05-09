@@ -12,7 +12,14 @@ Henan    | thud          | [7918220872b2](https://github.com/urho3d/Urho3D/commi
 
 ## Setting build system
 
+[Recommended Distributions](https://www.yoctoproject.org/docs/2.6/mega-manual/mega-manual.html#detailed-supported-distros)
+
+[Required packages](https://www.yoctoproject.org/docs/2.6/mega-manual/mega-manual.html#required-packages-for-the-build-host)
+
+
 ### Creating a UrhoBox image
+
+`bitbake urhobox`
 
 ### Creating a Game for UrhoBox
 
