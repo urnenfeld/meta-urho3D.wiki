@@ -22,9 +22,9 @@ Ensure you have the [Required packages](https://www.yoctoproject.org/docs/2.6/me
 
 Place yourself in your desired directory to hold the build. Create a folder called "sources" where the layers, including the one which is hosted in this repo, are going to live.
 
-`$ mkdir sources
+`$ mkdir sources`
 
- $ cd sources`
+`$ cd sources`
 
 Now it is time to clone the layers:
 
