@@ -67,7 +67,7 @@ There are many topics which are configured here. But we are going to deal in thi
 
 From your build folder edit `conf/local.conf`
 
-Locate the variable MACHINE, and make sure it contains the HW supported that you want to build for. Check main table for the correct identifier.
+Locate the variable MACHINE, and make sure it contains the **HW supported** that you want to build for. Check the **Releases & Plans** table for the correct identifier.
 
 Raspberry Pi related build will need this definition(end of fine is ok):
 
