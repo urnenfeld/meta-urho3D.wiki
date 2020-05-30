@@ -69,7 +69,7 @@ From your build folder edit `conf/local.conf`
 
 Locate the variable MACHINE, and make sure it contains the **HW supported** that you want to build for. Check the **Releases & Plans** table for the correct identifier.
 
-Raspberry Pi related build will need this definition(end of fine is ok):
+Raspberry Pi related build will need this definition(end of file is ok):
 
 `MACHINE_FEATURES += "vc4graphics"`
 
@@ -95,7 +95,7 @@ The following lines will save space in your HD:
 
 `RM_WORK_EXCLUDE += "urho3d core-image-urho3d thefin urho3d-project-template"`
 
-Follow this link to have a [technical explanation](https://stackoverflow.com/a/45650135/3794981) and the reasoning... a like in the answer would be appreciated.
+Follow this link to have a [technical explanation](https://stackoverflow.com/a/45650135/3794981) and the reasoning... a like in the answer would be appreciated :).
 
 ### Creating a UrhoBox image
 
