@@ -93,7 +93,7 @@ The following lines will save space in your HD:
 
 `INHERIT += "rm_work"`
 
-`RM_WORK_EXCLUDE += "urho3d core-image-urho3d thefin urho3d-project-template"`
+`RM_WORK_EXCLUDE += "urho3d core-image-urho3d thefin urho3d-project-template urhobox"`
 
 Follow this link to have a [technical explanation](https://stackoverflow.com/a/45650135/3794981) and the reasoning... a like in the answer would be appreciated :).
 
