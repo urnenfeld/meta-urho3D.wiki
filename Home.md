@@ -105,6 +105,10 @@ If everything went fine you should be able to:
 
 and after 2-6 hours, you will have the urhobox*.rpi-sdimg file in tmp/deploy/images/raspberrypi0-wifi from your build folder.
 
+> There is a known problem with thefin. If it did not built at first stage just make.
+> `bitbake thefin -c cleanall -f`
+> and repeat previous step
+
 ### Creating a Game for UrhoBox
 
 Ongoing...
