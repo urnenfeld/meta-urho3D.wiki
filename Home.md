@@ -2,6 +2,8 @@
 
 UrhoBox is the product resulting of meta-urho3d. The aim of UrhoBox is building a gamming system optimized for open source game enigne Urho3D, based on existing hardware.
 
+[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/E1E71WXFD)
+
 ## Releases & Plans
 
 Codename | Yocto Version | Engine Version | HW Supported | Status
